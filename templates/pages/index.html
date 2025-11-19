@@ -1,0 +1,476 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esra Abdalla</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- icon -->
+    <link rel="icon" href="{% static 'images/avatar.png' %}" type="image/x-icon">
+    <style>
+        .project-image {
+            object-fit: cover;
+            height: 200px;
+            width: 100%;
+        }
+          .skill-item {
+        transition: all 0.3s ease;
+        border: 2px solid transparent;
+    }
+    .skill-item:hover {
+        transform: translateY(-5px);
+        border-color: #0d6efd;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15) !important;
+    }
+    section .container .row h2{
+        color: #0d6efd; 
+        margin-top: 15px;
+        padding: 15px;
+        
+    }
+    </style>
+</head>
+<body>
+    <!-- nav bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary  fixed-top"> 
+        <div class="container">
+            <a class="navbar-brand" href="{% url 'home' %}">Esra Abdalla</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="{% url 'home' %}">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- end nav bar -->
+    <!-- Hero Section -->
+    <section class="bg-light py-5" style="padding-top: 100px !important;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1 class="display-4 fw-bold">Hi, I'm <span class="text-primary">Esra Abdalla</span></h1>
+                    <p class="lead">I'm a passionate Django developer building my skills one project at a time. Welcome
+                        to
+                        my digital space where ideas come to life.</p>
+                    <a href="#projects" class="btn btn-primary btn-lg mt-3">View My Work</a>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <div style="width: 500px; height: 500px; border-radius: 50%;"
+                    class="mx-auto">
+                    <img src="{% static 'images/avatar.png' %}" class="img-fluid"
+                        style="width: 100%; height: 100%; border-radius: 50%;" alt="Sro's Avatar">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end Hero Section -->
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 mx-auto text-center">
+                    <h2 class="fw-bold mb-4">About Me</h2>
+                    <p class="text-muted lead">
+                        I'm a passionate self-taught developer diving deep into the world of Python and Django. I love
+                        building clean, functional web applications that solve real problems.
+                    </p>
+                    <p class="text-muted">
+                        When I'm not coding, you can find me exploring new technologies, contributing to open source
+                        projects, or enjoying a good book.
+                    </p>
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-road fa-2x text-primary mb-3"></i>
+                                    <h5>My Journey</h5>
+                                    <p class="text-muted">My journey in tech started with a curiosity about how websites
+                                        work, and it
+                                        quickly grew into a passion for building them myself. Over time, I’ve expanded
+                                        my skills in both
+                                        frontend and backend development.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-fire fa-2x text-primary mb-3"></i>
+                                    <h5>My Focus</h5>
+                                    <p class="text-muted">Right now, I’m focusing on mastering Django and strengthening
+                                        my problem-solving
+                                        skills through real-world projects. I enjoy turning ideas into functional
+                                        applications that people
+                                        can actually use.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-binoculars fa-2x text-primary mb-3"></i>
+                                    <h5>My Vision</h5>
+                                    <p class="text-muted">In the future, I aspire to work on impactful projects in web
+                                        development and
+                                        networking, while continuously learning and sharing knowledge with the tech
+                                        community.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--skills-->
+                    <!-- Skills Section -->
+                <!-- Skills Section -->
+                <section id="skills" class="py-5 bg-light">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12 text-center mb-5">
+                                <h2 class="fw-bold">Skills & Technologies</h2>
+                                <p class="text-muted">Here are the technologies I work with</p>
+                            </div>
+                        </div>
+            
+                        <div class="row justify-content-center">
+                            
+                            <div class="col-6 col-md-3 col-lg-3 mb-4 text-center"> 
+                                <div class="skill-item p-4 bg-white rounded shadow-sm" style="min-height: 150px;"> 
+                                    <i class="fab fa-python fa-3x text-primary mb-3"></i>
+                                    <h6 class="fw-bold mb-0">Python</h6>
+                                </div>
+                            </div>
+                
+                            <div class="col-6 col-md-3 col-lg-3 mb-4 text-center">
+                                <div class="skill-item p-4 bg-white rounded shadow-sm" style="min-height: 150px;">
+                                    <i class="fab fa-python fa-3x text-primary mb-3"></i>
+                                    <h6 class="fw-bold mb-0">Django</h6>
+                                </div>
+                            </div>
+                
+                            <div class="col-6 col-md-3 col-lg-3 mb-4 text-center">
+                                <div class="skill-item p-4 bg-white rounded shadow-sm" style="min-height: 150px;">
+                                    <i class="fab fa-html5 fa-3x text-danger mb-3"></i>
+                                    <h6 class="fw-bold mb-0">HTML5</h6>
+                                </div>
+                            </div>
+                
+                            <div class="col-6 col-md-3 col-lg-3 mb-4 text-center">
+                                <div class="skill-item p-4 bg-white rounded shadow-sm" style="min-height: 150px;">
+                                    <i class="fab fa-css3-alt fa-3x text-info mb-3"></i>
+                                    <h6 class="fw-bold mb-0">CSS3</h6>
+                                </div>
+                            </div>
+                
+                          
+                            <div class="col-6 col-md-3 col-lg-3 mb-4 text-center">
+                                <div class="skill-item p-4 bg-white rounded shadow-sm" style="min-height: 150px;">
+                                    <i class="fab fa-js-square fa-2x text-warning mb-3"></i> 
+                                    <h6 class="fw-bold mb-0">JavaScript</h6>
+                                </div>
+                            </div>
+                
+                            <div class="col-6 col-md-3 col-lg-3 mb-4 text-center">
+                                <div class="skill-item p-4 bg-white rounded shadow-sm" style="min-height: 150px;">
+                                    <i class="fab fa-bootstrap fa-3x text-purple mb-3"></i>
+                                    <h6 class="fw-bold mb-0">Bootstrap</h6>
+                                </div>
+                            </div>
+                
+                            <div class="col-6 col-md-3 col-lg-3 mb-4 text-center">
+                                <div class="skill-item p-4 bg-white rounded shadow-sm" style="min-height: 150px;">
+                                    <i class="fab fa-git-alt fa-3x text-dark mb-3"></i>
+                                    <h6 class="fw-bold mb-0">Git</h6>
+                                </div>
+                            </div>
+                
+                            <div class="col-6 col-md-3 col-lg-3 mb-4 text-center">
+                                <div class="skill-item p-4 bg-white rounded shadow-sm" style="min-height: 150px;">
+                                    <i class="fas fa-database fa-3x text-secondary mb-3"></i>
+                                    <h6 class="fw-bold mb-0">SQL</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                    <!-- end skills -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end About Section -->
+    <!-- Services Section -->
+    <section id="services" class="py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="fw-bold">Services I Offer</h2>
+                <p class="text-muted">Here are some of the services I can help you with.</p>
+            </div>
+        </div>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <!-- Service 1: Web Development -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-laptop-code fa-3x text-primary mb-3"></i>
+                        <h5>Web Development</h5>
+                        <p class="text-muted">Building responsive and modern websites using the latest technologies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2: Backend Development -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-server fa-3x text-primary mb-3"></i>
+                        <h5>Backend Development</h5>
+                        <p class="text-muted">Developing robust and scalable backend systems with Django.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3: Frontend Development -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-paint-brush fa-3x text-primary mb-3"></i>
+                        <h5>Frontend Development</h5>
+                        <p class="text-muted">Creating beautiful and user-friendly interfaces with HTML, CSS, and
+                            JavaScript.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mt-4"> 
+            <!-- Service 4: Responsive Design -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-mobile-alt fa-3x text-primary mb-3"></i>
+                        <h5>Responsive Design</h5>
+                        <p class="text-muted">Your website will be 100% responsive for all devices: Tablets, Phones, and
+                            Computers.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 5: Creative Design -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-pencil-alt fa-3x text-primary mb-3"></i>
+                        <h5>Creative Design</h5>
+                        <p class="text-muted">I can edit your current website by adding new content to make it much
+                            better.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 6: Support -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-headset fa-3x text-primary mb-3"></i>
+                        <h5>Support</h5>
+                        <p class="text-muted">Support is available if you want to make any changes to your website after
+                            delivering it.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 7: Web Ideas -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-lightbulb fa-3x text-primary mb-3"></i>
+                        <h5>Web Ideas</h5>
+                        <p class="text-muted">I could turn your ideas into real projects with high quality.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+    <!-- end Services Section -->
+    <!-- Projects Section -->
+
+    <section id="projects" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="fw-bold">My Projects</h2>
+                    <p class="text-muted">Here are some of the projects I've been working on.</p>
+                </div>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-2 row-cols-xl-3 g-4">
+                <!-- Loop through projects from the database -->
+                {% for project in projects %}
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <!-- Project Image -->
+                        {% if project.image %}
+                        <img src="{{ project.image.url }}" class="card-img-top project-image" alt="{{ project.title }}">
+                        {% else %}
+                        <!-- Placeholder image if no image is uploaded -->
+                        <img src="https://via.placeholder.com/300x200" class="card-img-top project-image"
+                            alt="{{ project.title }}">
+                        {% endif %}
+
+                        <div class="card-body">
+                            <h5 class="card-title">{{ project.title }}</h5>
+                            <p class="card-text">{{ project.description }}</p>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <div class="d-flex justify-content-between">
+                                <!-- View Project Button -->
+                                {% if project.project_url %}
+                                <a href="{{ project.project_url }}" target="_blank"
+                                    class="btn btn-outline-primary btn-sm">View
+                                    Project</a>
+                                {% else %}
+                                <a href="#" class="btn btn-outline-secondary btn-sm disabled">No Link</a>
+                                {% endif %}
+
+                                <!-- GitHub Button -->
+                                {% if project.github_url %}
+                                <a href="{{ project.github_url }}" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="fab fa-github"></i> Code</a>
+                                {% else %}
+                                <a href="#" class="btn btn-outline-secondary btn-sm disabled"><i
+                                        class="fab fa-github"></i> No
+                                    Code</a>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% empty %}
+                <!-- This block is shown if there are no projects -->
+                <div class="col-12 text-center">
+                    <p class="text-muted">No projects published yet.</p>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- end Projects Section -->
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="fw-bold">Get In Touch</h2>
+                    <p class="text-muted">I'm always open to discussing new projects and opportunities.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- معلومات التواصل -->
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                            <h5>Email</h5>
+                            <p class="text-muted">Esra21mo@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                            <h5>Phone</h5>
+                            <p class="text-muted">+249 99 166 0019</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-map-marker-alt fa-2x text-primary mb-3"></i>
+                            <h5>Location</h5>
+                            <p class="text-muted">Khartoum, Sudan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- نموذج الاتصال -->
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h4 class="card-title text-center mb-4">Send Me a Message</h4>
+                            <form method="post">
+                                {% csrf_token %}
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Your Name</label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="4" name="message"
+                                        required></textarea>
+                                </div>
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-primary">Send Message</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end Contact Section -->
+    <!-- Footer -->
+    <footer class="bg-primary text-light py-4">
+        <div class="container">
+            <div class="row align-items-center text-center">
+                <div class="text-center">
+                    <p class="mb-3">All Rights Reserved |  for Esra Abdalla &copy; 2025</p>
+                </div>
+                <!-- روابط السوشيال ميديا -->
+                <div class="text-center">
+                    <a href="https://github.com/Esra21abdalla" class="text-light me-3"><i class="fab fa-github fa-lg"></i></a>
+                    <a href="https://www.linkedin.com/in/esra-abdalla-423313289/" class="text-light me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+                    <a href="https://web.facebook.com/profile.php?id=100080201713816" class="text-light me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="https://www.instagram.com/esra21abdalla/" class="text-light"><i class="fab fa-instagram fa-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

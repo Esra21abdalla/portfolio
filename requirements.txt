@@ -1,0 +1,5 @@
+Django>=5.0.0
+asgiref>=3.0.0
+sqlparse>=0.4.0
+tzdata>=2020.0
+Pillow>=9.0.0
